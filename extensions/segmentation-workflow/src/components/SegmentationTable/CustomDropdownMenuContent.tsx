@@ -109,16 +109,6 @@ export const CustomDropdownMenuContent = () => {
       <DropdownMenuItem
         onClick={e => {
           e.preventDefault();
-          actions.onSegmentationComplete(segmentationId);
-        }}
-      >
-        <Icons.Export className="text-foreground" />
-        <span className="pl-2">{t('Complete Segmentation')}</span>
-      </DropdownMenuItem>
-
-      <DropdownMenuItem
-        onClick={e => {
-          e.preventDefault();
           actions.onSegmentationCompleteDownload(segmentationId);
         }}
       >

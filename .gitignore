@@ -16,6 +16,9 @@
 !examples/
 !examples/**
 
+!demo/
+!demo/**
+
 !tests/
 !tests/**
 
